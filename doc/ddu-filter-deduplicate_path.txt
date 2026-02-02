@@ -1,0 +1,51 @@
+*ddu-filter-deduplicate_path.txt*	Deduplicate items by file path
+
+Author: s-show
+License: MIT
+
+==============================================================================
+CONTENTS				*ddu-filter-deduplicate_path-contents*
+
+Introduction		|ddu-filter-deduplicate_path-introduction|
+Install			|ddu-filter-deduplicate_path-install|
+Examples		|ddu-filter-deduplicate_path-examples|
+Params			|ddu-filter-deduplicate_path-params|
+
+==============================================================================
+INTRODUCTION			*ddu-filter-deduplicate_path-introduction*
+
+This filter removes duplicate items based on |ddu-item-attribute-action| path.
+
+When multiple items share the same path, the last occurrence is kept.
+
+This is useful when combining multiple sources where the same file may
+appear more than once.
+
+==============================================================================
+INSTALL				*ddu-filter-deduplicate_path-install*
+
+Please install "ddu.vim" and "denops.vim".
+
+https://github.com/Shougo/ddu.vim
+https://github.com/vim-denops/denops.vim
+
+==============================================================================
+EXAMPLES			*ddu-filter-deduplicate_path-examples*
+
+>
+	call ddu#custom#patch_global(#{
+	  \   sourceOptions: #{
+	  \     _: #{
+	  \       filters: ['deduplicate_path'],
+	  \     },
+	  \   },
+	  \ })
+<
+
+==============================================================================
+PARAMS				*ddu-filter-deduplicate_path-params*
+
+This filter has no params.
+
+==============================================================================
+vim:tw=78:ts=8:ft=help:norl:noet:fen:noet:
